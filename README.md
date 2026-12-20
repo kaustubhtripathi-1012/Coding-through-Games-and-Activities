@@ -1,5 +1,8 @@
 # Coding through games and activities.
-# We have a 5 Worlds in that we have a 5 level on each worlds.
-# Every level have a difficult to pervious level.
-# After Completing the World we have a certificate of world.
-# You can go a top of leaderboard.
+
+**Live Demo:** [https://coding-through-games-and-activities.vercel.app](https://coding-through-games-and-activities.vercel.app)
+
+- We have 5 Worlds, with 5 levels in each world.
+- Every level increases in difficulty from the previous level.
+- After completing a World, you earn a World certificate.
+- Compete to reach the top of the leaderboard.
