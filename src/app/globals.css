@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Quicksand:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-quicksand: 'Quicksand', system-ui, sans-serif;
+  --font-jetbrains: 'JetBrains Mono', monospace;
+}
+
+body {
+  font-family: var(--font-quicksand);
+  background-color: #F8FAFC;
+  color: #1E293B;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Custom 3D Cartoon Tactile Button utilities */
+.btn-3d {
+  position: relative;
+  transition: all 0.1s ease-in-out;
+  transform: translateY(0);
+}
+
+.btn-3d:active:not(:disabled) {
+  transform: translateY(4px);
+}
+
+.btn-blue {
+  background-color: #3B82F6;
+  color: white;
+  border-bottom: 5px solid #1D4ED8;
+  border-radius: 1rem;
+}
+.btn-blue:hover:not(:disabled) {
+  background-color: #2563EB;
+}
+.btn-blue:active:not(:disabled) {
+  border-bottom-width: 1px;
+}
+
+.btn-green {
+  background-color: #10B981;
+  color: white;
+  border-bottom: 5px solid #047857;
+  border-radius: 1rem;
+}
+.btn-green:hover:not(:disabled) {
+  background-color: #059669;
+}
+.btn-green:active:not(:disabled) {
+  border-bottom-width: 1px;
+}
+
+.btn-purple {
+  background-color: #8B5CF6;
+  color: white;
+  border-bottom: 5px solid #6D28D9;
+  border-radius: 1rem;
+}
+.btn-purple:hover:not(:disabled) {
+  background-color: #7C3AED;
+}
+.btn-purple:active:not(:disabled) {
+  border-bottom-width: 1px;
+}
+
+.btn-amber {
+  background-color: #F59E0B;
+  color: #1E293B;
+  border-bottom: 5px solid #B45309;
+  border-radius: 1rem;
+}
+.btn-amber:hover:not(:disabled) {
+  background-color: #D97706;
+}
+.btn-amber:active:not(:disabled) {
+  border-bottom-width: 1px;
+}
+
+.btn-gray {
+  background-color: #E2E8F0;
+  color: #475569;
+  border-bottom: 5px solid #94A3B8;
+  border-radius: 1rem;
+}
+.btn-gray:hover:not(:disabled) {
+  background-color: #CBD5E1;
+}
+.btn-gray:active:not(:disabled) {
+  border-bottom-width: 1px;
+}
+
+/* Playful cartoon card styling */
+.cartoon-card {
+  background: white;
+  border: 3px solid #E2E8F0;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 0 0 rgba(226, 232, 240, 0.8);
+  transition: all 0.2s ease;
+}
+
+.cartoon-card-interactive:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 0 0 rgba(203, 213, 225, 0.8);
+  border-color: #CBD5E1;
+}
+
+/* Logic Blocks */
+.code-block {
+  font-family: var(--font-jetbrains);
+  font-weight: 700;
+  border-radius: 0.75rem;
+  border-bottom: 4px solid rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  user-select: none;
+}
+
+.code-block:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.code-block:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+/* Grid & Maze animations */
+@keyframes pulseTarget {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.6));
+  }
+  50% {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 14px rgba(245, 158, 11, 0.9));
+  }
+}
+
+.pulse-target {
+  animation: pulseTarget 1.5s infinite ease-in-out;
+}
+
+/* Printable Certificate styles */
+@media print {
+  body {
+    background: white;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .certificate-print-area {
+    border: 8px double #3B82F6 !important;
+    box-shadow: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    page-break-inside: avoid;
+  }
+}
